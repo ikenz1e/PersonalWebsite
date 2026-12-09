@@ -1,0 +1,206 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap');
+
+:root{
+    --colour-midnight: #111827;
+    --colour-off-white: #f8fafc;
+    --colour-slate: #64748b;
+    --colour-slate-dark-accent: #1f2937;
+    --colour-slate-light-accent: #94a3b8;
+    --colour-blue-accent: #2563eb;
+    --colour-blue-accent-light: #60A5FA;
+    --colour-blue-accent-dark: #1E3A5F;
+
+    --colour-blue-accent-transparent: rgba(37, 99, 235, 0.5);
+    --colour-blue-accent-dark-transparent: rgba(37, 99, 235, 0.5);
+
+    --colour-text-primary: var(--colour-off-white);
+    --colour-text-secondary: var(--colour-slate-light-accent);
+
+    --font-heading: 'Manrope', sans-serif;
+    --font-body: 'Inter', sans-serif;
+
+    --colour-card-background: #273449;
+    --colour-card-secondary: #334155;
+
+}
+
+body{
+    background-color: var(--colour-midnight);
+    color: var(--colour-text-primary);
+    font-family: var(--font-body);
+}
+
+h1, h2, h3, h4, h5, h6{
+    font-family: var(--font-heading);
+}
+
+#above-intro{
+    width: 80%;
+}
+
+#sub-intro-title{
+    color: var(--colour-blue-accent);
+}
+
+.sub-text {
+    color: var(--colour-text-secondary);
+}
+
+#center-container{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+}
+
+nav{
+    position: sticky;
+    top: 10px;
+    background-color: var(--colour-midnight);
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+    width: 70%;
+
+    padding: 0 1rem;
+    border-radius: 0.25rem;
+}
+
+.nav-button{
+    background-color: var(--colour-blue-accent);
+    border: none;
+    padding: 0.5rem 1rem;
+    border-radius: 0.25rem;
+    cursor: pointer;
+    color: var(--colour-text-primary);
+    text-decoration: none;
+    font-size: small;
+}
+
+.info-tag-blue{
+    float: left;
+    background-color: var(--colour-blue-accent-dark-transparent);
+    color: var(--colour-blue-accent-light);
+    padding: 0.1rem 0.5rem;
+    border-radius: 0.75rem;
+}
+
+#availability-tag-hold{
+   width: 80%;
+}
+
+.content-div{
+    width: 100%;
+    background-color: var(--colour-slate-dark-accent);
+    width: 80%;
+    margin-top: 1.5rem;
+    border-radius: 0.5rem;
+}
+
+.content-div h1, .content-div h2, .content-div h3, .content-div h4, .content-div h5, .content-div h6, .content-div p{
+    padding: 0 0.8rem;
+}
+
+.skip-text{
+    color: var(--colour-text-primary);
+}
+
+.text-link{
+    color: var(--colour-text-primary);
+    text-decoration: none;
+}
+
+#pfp{
+    border-radius: 50%;
+    width: 90%;
+}
+
+#intro-div{
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: space-between;
+}
+
+#intro-div .text-holder{
+    width: 80%;
+    height: 100%;
+}
+
+#image-holder{
+    width: 20%;
+}
+
+.image-sub{
+    font-size: xx-small;
+    color: var(--colour-text-secondary);
+}
+
+.card-holder{
+    display: flex;
+    flex-direction: row;
+    overflow-x: scroll;
+}
+.card-holder::-webkit-scrollbar{
+    height: 8px;
+}
+.card-holder::-webkit-scrollbar-track{
+    display: none;
+}
+.card-holder::-webkit-scrollbar-thumb{
+    background-color: var(--colour-blue-accent);
+    border-radius: 0.5rem;
+}
+.card-image{
+    border-radius: 0.75rem 0.75rem 0 0;
+}
+
+.project-card {
+    background-color: var(--colour-card-background);
+    border-radius: 0.75rem;
+
+    display: flex;
+    flex-direction: column;
+    width: 20%;
+    margin: 2px 5px 10px 10px;
+    height: 565px;
+}
+
+.skills-card-holder{
+    display: flex;
+    flex-direction: column;
+    padding-left: 20px;
+    overflow-x: scroll;
+    gap: 20px;
+}
+.skills-card-holder::-webkit-scrollbar{
+    height: 8px;
+}
+.skills-card-holder::-webkit-scrollbar-track{
+    display: none;
+}
+.skills-card-holder::-webkit-scrollbar-thumb{
+    background-color: var(--colour-blue-accent);
+    border-radius: 0.5rem;
+}
+
+.skills-card-row{
+    display: flex;
+    flex-direction: row;
+    gap: 20px;
+}
+
+.skills-card{
+    background-color: var(--colour-card-background);
+    width: 20%;
+    border-radius: 10px;
+    padding: 10px;
+}
+.language-tag{
+    background-color: #1E3A5F;
+    color: #60A5FA;
+    padding: 0.1rem 0.5rem;
+    border-radius: 10px;
+    max-width: max-content;
+}
