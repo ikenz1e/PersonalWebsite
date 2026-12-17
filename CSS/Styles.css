@@ -208,7 +208,7 @@ nav{
     max-width: max-content;
 }
 
-.mobile-nav-icon{
+#mobile-nav-icon{
     display: none;
 }
 
