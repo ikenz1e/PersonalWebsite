@@ -161,10 +161,12 @@ nav{
     border-radius: 0.75rem;
 
     display: flex;
-    flex-direction: column;
-    width: 20%;
+    flex-direction: column; 
+    min-width: 20%;
+    max-width: 50%;
     margin: 2px 5px 10px 10px;
-    height: 565px;
+    max-height: fit-content;
+   
 }
 
 .skills-card-holder{
@@ -193,7 +195,8 @@ nav{
 
 .skills-card{
     background-color: var(--colour-card-background);
-    width: 20%;
+    min-width: fit-content;
+    max-width: 40%;
     border-radius: 10px;
     padding: 10px;
 }
@@ -288,6 +291,20 @@ nav{
 
     .change #mobile-nav-icon-component-3 {
         transform: translate(0, -11px) rotate(45deg);
+    }
+
+    .project-card{
+        min-width: 40%;
+        max-width: 60%;
+    }
+
+}
+
+@media screen and (max-width: 425px){
+    .card-holder{
+        display: flex;
+        flex-direction: column;
+        align-items: center;
     }
 
 }
